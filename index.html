@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#101923" />
+  <title>Highway Hustle — Road Trip</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <canvas id="game" aria-label="Highway driving game"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Highway Hustle home"><span class="brand-mark">H</span><span>HIGHWAY<span class="brand-light"> HUSTLE</span><small>ROAD TRIP · 01</small></span></a>
+      <div class="top-actions"><span class="live-pill"><i></i> LIVE RUN</span><button class="icon-btn" id="soundBtn" aria-label="Toggle sound">♫</button><button class="icon-btn" id="pauseBtn" aria-label="Pause game">Ⅱ</button></div>
+    </header>
+    <section class="hud" aria-label="Game stats">
+      <div class="stat-card speed-card"><div class="stat-label"><span class="tiny-icon">◉</span> SPEED</div><div class="speed-line"><strong id="speed">084</strong><span>KM/H</span></div><div class="speed-meter"><i id="speedMeter"></i></div></div>
+      <div class="stat-card distance-card"><div class="stat-label">DISTANCE</div><strong><span id="distance">0.0</span><small> KM</small></strong><div class="route-name">ROUTE 66 <span>→</span></div></div>
+      <div class="stat-card coin-card"><div class="stat-label"><span class="coin-glyph">●</span> COINS</div><strong id="coins">000</strong><div class="coin-sub">PICK UP & POWER UP</div></div>
+    </section>
+    <div class="location-chip"><span class="loc-dot"></span><span id="location">SUNSET VALLEY</span><span class="loc-sep">/</span><span class="loc-next">NEXT: DUSTY SPRINGS</span></div>
+    <div class="boost-panel"><div class="boost-top"><span>⚡ NITRO BOOST</span><b id="boostPercent">100%</b></div><div class="boost-track"><i id="boostMeter"></i></div><button id="boostBtn" class="boost-btn"><span>⚡</span> HOLD TO BOOST <kbd>SPACE</kbd></button></div>
+    <div class="difficulty"><span>ROAD MODE</span><button data-mode="easy">EASY</button><button class="selected" data-mode="normal">NORMAL</button><button data-mode="hard">HARD</button></div>
+    <div class="controls-hint"><kbd>←</kbd><kbd>→</kbd><span>STEER</span><kbd>↑</kbd><span>ACCELERATE</span></div>
+    <div class="touch-controls"><button id="leftBtn" class="steer-btn" aria-label="Steer left">‹</button><div class="pedals"><button id="brakeBtn" class="pedal brake">BRAKE</button><button id="gasBtn" class="pedal gas">GAS <span>›</span></button></div><button id="rightBtn" class="steer-btn" aria-label="Steer right">›</button></div>
+    <div class="toast" id="toast"></div>
+    <div class="overlay" id="overlay"><div class="overlay-card"><div class="overlay-icon" id="overlayIcon">✦</div><p class="eyebrow" id="overlayEyebrow">YOUR OPEN ROAD AWAITS</p><h1 id="overlayTitle">THE LONG<br><em>WAY HOME.</em></h1><p class="overlay-copy" id="overlayCopy">Dodge the traffic. Scoop up coins. Make this road yours.</p><div class="overlay-details"><span>🚗 <b>CARS & TRUCKS</b></span><span>⚡ <b>NITRO BOOST</b></span><span>🌵 <b>ENDLESS ROAD</b></span></div><button id="playBtn" class="play-btn">START YOUR DRIVE <span>→</span></button><div class="overlay-foot">WASD / ARROWS TO DRIVE <span>•</span> SPACE FOR NITRO</div></div></div>
+    <div class="pause-badge" id="pauseBadge">PAUSED <button id="resumeBtn">RESUME →</button></div>
+    <footer><span>© HIGHWAY HUSTLE</span><span>KEEP YOUR EYES ON THE ROAD <b>✳</b></span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
